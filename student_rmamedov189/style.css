@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: rgba(137, 43, 226, 0.349);
+}
+header>h1{
+    font-family: "Jacquarda Bastarda 9", serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    list-style: none;
+}
+a{
+    font-family: "Jacquarda Bastarda 9", serif;
+    color: white;
+    text-decoration: none;
+}
+body{
+    background-image: url(maxresdefault.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+h2{
+    color: aqua;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+p{
+    color: aqua;
+    display: flex;
+    justify-content: center;
+}
+
+.game{
+    background-color: rgba(137, 43, 226, 0.349);
+    margin: 5% 15%;
+    padding: 2% 5%;
+}
+
+.art{
+    margin: 70px;
+    border-radius: 8px;
+}
+
+.aart1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+        display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 480px) {
+    ul {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 1%;
+    }
+    header, .game {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    
+}
